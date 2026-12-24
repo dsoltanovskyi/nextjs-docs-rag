@@ -1,0 +1,18 @@
+:root { color-scheme: light dark; font-family: system-ui, sans-serif; line-height: 1.55; }
+body { margin: 0; }
+main { max-width: 46rem; margin: 0 auto; padding: 1.5rem 1rem 6rem; }
+h1 { font-size: 1.4rem; }
+h2 { font-size: 1.05rem; margin-top: 2rem; }
+.hint { opacity: 0.65; font-size: 0.9rem; }
+.error { color: light-dark(#b00020, #ff8a9a); }
+pre { overflow-x: auto; padding: 0.75rem; border: 1px solid #8884; border-radius: 6px; }
+.sources { font-size: 0.9rem; opacity: 0.75; }
+.sources .cited { opacity: 1; font-weight: 600; }
+form {
+  position: fixed; bottom: 0; left: 0; right: 0;
+  display: flex; gap: 0.5rem; max-width: 46rem;
+  margin: 0 auto; padding: 1rem; background: Canvas;
+}
+input { flex: 1; min-width: 0; font: inherit; padding: 0.6rem; }
+button { font: inherit; padding: 0.6rem 1.1rem; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
