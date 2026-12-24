@@ -1,0 +1,613 @@
+{
+ "name": "chunk-250",
+ "date": "2026-12-24T20:06:35+00:00",
+ "config": {
+  "chunk_tokens": 250,
+  "chunks": 8749,
+  "hybrid": false,
+  "rerank": false,
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "docs_commit": "975316f40fa35190800c810527eeeeba42f09310",
+  "claude_model": null
+ },
+ "questions": 50,
+ "metrics": {
+  "recall@5": 0.8,
+  "recall@5_page": 0.825,
+  "mrr@5": 0.6,
+  "retrieval_ms_p50": 37.5,
+  "retrieval_ms_p95": 48.7
+ },
+ "rows": [
+  {
+   "id": 1,
+   "question": "What command creates a new Next.js project from the terminal?",
+   "top": [
+    "pages/getting-started/installation#create-with-the-cli",
+    "app/getting-started/installation#create-with-the-cli",
+    "pages/getting-started/installation#create-with-the-cli",
+    "pages/api-reference/cli/create-next-app",
+    "app/api-reference/cli/create-next-app"
+   ],
+   "rank": 2
+  },
+  {
+   "id": 2,
+   "question": "How do I self-host a Google font without the browser sending requests to Google?",
+   "top": [
+    "app/getting-started/fonts#google-fonts",
+    "pages/getting-started/fonts#google-fonts",
+    "app/api-reference/components/font",
+    "pages/api-reference/components/font",
+    "app/getting-started/fonts"
+   ],
+   "rank": 1
+  },
+  {
+   "id": 3,
+   "question": "Which prop should I set so a remote picture gets a blurred placeholder while it loads?",
+   "top": [
+    "pages/api-reference/components/image-legacy#blurdataurl",
+    "app/api-reference/components/image#blurdataurl",
+    "pages/api-reference/components/image#blurdataurl",
+    "app/api-reference/components/image#placeholder",
+    "pages/api-reference/components/image#placeholder"
+   ],
+   "rank": 2
+  },
+  {
+   "id": 4,
+   "question": "How can I allow images from an external hostname to be optimized?",
+   "top": [
+    "pages/guides/self-hosting#image-optimization",
+    "app/guides/self-hosting#image-optimization",
+    "app/api-reference/components/image#domains",
+    "pages/api-reference/components/image-legacy#domains",
+    "pages/api-reference/components/image#domains"
+   ],
+   "rank": null
+  },
+  {
+   "id": 5,
+   "question": "How do I expire all cached entries that share a label after a form submission, so the user sees their own change immediately?",
+   "top": [
+    "app/api-reference/config/next-config-js/cacheHandlers#get",
+    "app/api-reference/functions/updateTag#client-cache-behavior",
+    "app/guides/server-actions#choosing-a-cache-update",
+    "app/api-reference/config/next-config-js/cacheHandlers#in-memory-handler-for-learning-and-debugging",
+    "app/guides/upgrading/version-16#updatetag"
+   ],
+   "rank": 2
+  },
+  {
+   "id": 6,
+   "question": "How do I control how long the result of a cached function stays fresh?",
+   "top": [
+    "pages/api-reference/config/next-config-js/headers#cache-control",
+    "app/guides/caching-without-cache-components#unstable_cache-for-non-fetch-functions",
+    "pages/api-reference/config/next-config-js/headers#cache-control",
+    "app/api-reference/directives/use-cache#cache-output",
+    "pages/building-your-application/data-fetching/get-server-side-props#caching-with-server-side-rendering-ssr"
+   ],
+   "rank": null
+  },
+  {
+   "id": 7,
+   "question": "How can I purge the cache for one specific URL path on demand?",
+   "top": [
+    "app/guides/caching-without-cache-components#fetchcache",
+    "app/guides/caching-without-cache-components#fetchcache",
+    "app/api-reference/functions/cacheTag#usage",
+    "app/guides/caching-without-cache-components#fetchcache",
+    "app/guides/caching-without-cache-components#fetchcache"
+   ],
+   "rank": null
+  },
+  {
+   "id": 8,
+   "question": "Which directive marks a component as running in the browser?",
+   "top": [
+    "app/api-reference/directives",
+    "app/api-reference/directives",
+    "app/api-reference/directives#where-to-place-a-directive",
+    "app/glossary#use-client-directive",
+    "app/api-reference/directives#where-to-place-a-directive"
+   ],
+   "rank": null
+  },
+  {
+   "id": 9,
+   "question": "How do I stop server-only code with secrets from being imported into a client bundle?",
+   "top": [
+    "app/guides/data-security#preventing-client-side-execution-of-server-only-code",
+    "app/getting-started/server-and-client-components#preventing-environment-poisoning",
+    "app/getting-started/server-and-client-components#preventing-environment-poisoning",
+    "app/getting-started/server-and-client-components#preventing-environment-poisoning",
+    "app/guides/data-security#preventing-client-side-execution-of-server-only-code"
+   ],
+   "rank": 1
+  },
+  {
+   "id": 10,
+   "question": "How can I show a skeleton while a route segment is still loading?",
+   "top": [
+    "app/getting-started/project-structure#opting-for-loading-skeletons-on-a-specific-route",
+    "app/getting-started/fetching-data#with-loadingjs",
+    "app/api-reference/file-conventions/route-segment-config/ensureStatic#false",
+    "app/api-reference/file-conventions/route-segment-config",
+    "app/api-reference/file-conventions/route-segment-config#version-history"
+   ],
+   "rank": 2
+  },
+  {
+   "id": 11,
+   "question": "How do I catch runtime errors thrown inside one part of my app and offer a retry button?",
+   "top": [
+    "app/api-reference/functions/catchError#fallback",
+    "app/api-reference/functions/catchError#recovering-from-errors",
+    "app/getting-started/error-handling#nested-error-boundaries",
+    "app/getting-started/error-handling#nested-error-boundaries",
+    "app/api-reference/functions/catchError#recovering-from-errors"
+   ],
+   "rank": 3
+  },
+  {
+   "id": 12,
+   "question": "How can one folder match any number of URL segments?",
+   "top": [
+    "app/api-reference/functions/use-selected-layout-segments#returns",
+    "app/glossary#catch-all-segments",
+    "app/api-reference/functions/use-selected-layout-segment#returns",
+    "app/glossary#route-segment",
+    "pages/api-reference/components/image-legacy#remote-patterns"
+   ],
+   "rank": 2
+  },
+  {
+   "id": 13,
+   "question": "How do I organize routes into folders that don't appear in the URL?",
+   "top": [
+    "app/getting-started/project-structure#organize-routes-without-affecting-the-url-path",
+    "app/getting-started/project-structure#route-groups-and-private-folders",
+    "app/getting-started/project-structure#organize-routes-without-affecting-the-url-path",
+    "pages/getting-started/project-structure#routes",
+    "app/getting-started/project-structure#route-groups-and-private-folders"
+   ],
+   "rank": 1
+  },
+  {
+   "id": 14,
+   "question": "How can I render two independent pages side by side in the same layout?",
+   "top": [
+    "pages/building-your-application/routing/pages-and-layouts#per-page-layouts",
+    "pages/building-your-application/routing/pages-and-layouts#single-shared-layout-with-custom-app",
+    "app/glossary#layout",
+    "app/api-reference/file-conventions/parallel-routes#tab-groups",
+    "app/getting-started/layouts-and-pages#nesting-layouts"
+   ],
+   "rank": 4
+  },
+  {
+   "id": 15,
+   "question": "How do I open a photo in a modal while keeping a shareable URL for it?",
+   "top": [
+    "app/api-reference/file-conventions/intercepting-routes#modals",
+    "app/api-reference/file-conventions/parallel-routes#opening-the-modal",
+    "app/api-reference/file-conventions/intercepting-routes#modals",
+    "app/api-reference/file-conventions/parallel-routes#modals",
+    "app/api-reference/file-conventions/parallel-routes#opening-the-modal"
+   ],
+   "rank": 1
+  },
+  {
+   "id": 16,
+   "question": "How do I limit which request paths my proxy file runs on?",
+   "top": [
+    "app/api-reference/config/next-config-js/skipProxyUrlNormalize#good-to-know",
+    "pages/api-reference/config/next-config-js/skipProxyUrlNormalize#good-to-know",
+    "pages/api-reference/config/next-config-js/proxyClientMaxBodySize#good-to-know",
+    "pages/api-reference/file-conventions/proxy#matcher",
+    "app/api-reference/config/next-config-js/proxyClientMaxBodySize#good-to-know"
+   ],
+   "rank": null
+  },
+  {
+   "id": 17,
+   "question": "What happened to middleware.js in version 16 and how do I rename it?",
+   "top": [
+    "app/api-reference/file-conventions/proxy#why-the-change",
+    "pages/api-reference/file-conventions/proxy#why-the-change",
+    "pages/guides/upgrading/codemods#migrate-from-deprecated-middleware-convention-to-proxy",
+    "app/guides/upgrading/codemods#migrate-from-deprecated-middleware-convention-to-proxy",
+    "app/api-reference/file-conventions/middleware"
+   ],
+   "rank": 1
+  },
+  {
+   "id": 18,
+   "question": "How can I set a cookie in response to a user action on the server?",
+   "top": [
+    "pages/api-reference/functions/next-response#setname-value",
+    "app/api-reference/functions/next-response#setname-value",
+    "app/api-reference/functions/cookies#setting-a-cookie",
+    "app/getting-started/mutating-data#cookies",
+    "app/api-reference/functions/next-response#cookies"
+   ],
+   "rank": 3
+  },
+  {
+   "id": 19,
+   "question": "How do I read the incoming Authorization header in a server component?",
+   "top": [
+    "app/api-reference/functions/headers#using-the-authorization-header",
+    "app/api-reference/functions/headers",
+    "app/guides/authentication#server-components",
+    "app/api-reference/file-conventions/route#headers",
+    "app/guides/authentication#server-actions"
+   ],
+   "rank": 1
+  },
+  {
+   "id": 20,
+   "question": "How can I run some logging work after the response has already been sent to the user?",
+   "top": [
+    "app/guides/background-jobs#best-effort-work-with-after",
+    "app/api-reference/functions/after#in-route-handlers-and-server-functions",
+    "app/api-reference/functions/after#in-route-handlers-and-server-functions",
+    "app/guides/background-jobs#best-effort-work-with-after",
+    "app/api-reference/functions/after#with-cache-components"
+   ],
+   "rank": 2
+  },
+  {
+   "id": 21,
+   "question": "How do I pre-build dynamic pages at build time in the App Router?",
+   "top": [
+    "app/api-reference/file-conventions/dynamic-routes#with-generatestaticparams",
+    "app/guides/public-static-pages#next-steps",
+    "app/guides/rendering-philosophy#build-time-prerendering",
+    "app/guides/keeping-pages-static#next-steps",
+    "app/guides/public-static-pages#dynamic-components"
+   ],
+   "rank": 1
+  },
+  {
+   "id": 22,
+   "question": "How do I set the page title and description based on data fetched for that page?",
+   "top": [
+    "community/contribution-guide#required-fields",
+    "community/contribution-guide#optional-fields",
+    "app/api-reference/file-conventions/page#displaying-content-based-on-params",
+    "app/api-reference/functions/generate-metadata#absolute",
+    "app/getting-started/metadata-and-og-images#generated-metadata"
+   ],
+   "rank": 4
+  },
+  {
+   "id": 23,
+   "question": "How can I generate a sitemap from code?",
+   "top": [
+    "app/api-reference/file-conventions/metadata/sitemap#generating-a-sitemap-using-code-js-ts",
+    "app/api-reference/file-conventions/metadata/sitemap#generating-a-sitemap-using-code-js-ts",
+    "app/api-reference/file-conventions/metadata/sitemap#generating-a-sitemap-using-code-js-ts",
+    "app/api-reference/file-conventions/metadata/sitemap#generating-a-sitemap-using-code-js-ts",
+    "app/api-reference/file-conventions/metadata/sitemap#generate-a-localized-sitemap"
+   ],
+   "rank": 1
+  },
+  {
+   "id": 24,
+   "question": "How do I define rules for search engine crawlers?",
+   "top": [
+    "app/api-reference/file-conventions/metadata/robots#customizing-specific-user-agents",
+    "app/api-reference/file-conventions/loading#status-codes",
+    "pages/api-reference/config/next-config-js/rewrites#path-matching",
+    "pages/api-reference/config/eslint#rules",
+    "app/api-reference/file-conventions/metadata/robots#non-standard-directives"
+   ],
+   "rank": 1
+  },
+  {
+   "id": 25,
+   "question": "What status codes does a permanent redirect defined in the config file use?",
+   "top": [
+    "app/api-reference/functions/redirect#why-does-redirect-use-307-and-308",
+    "pages/api-reference/functions/get-static-props#redirect",
+    "app/api-reference/config/next-config-js/redirects",
+    "pages/api-reference/config/next-config-js/redirects",
+    "app/api-reference/functions/permanentRedirect"
+   ],
+   "rank": 1
+  },
+  {
+   "id": 26,
+   "question": "How can I proxy a URL to an external site without changing what the address bar shows?",
+   "top": [
+    "pages/api-reference/config/next-config-js/skipProxyUrlNormalize#reading-the-url-as-the-client-sent-it",
+    "pages/api-reference/components/link#prefetching-links-in-proxy",
+    "app/api-reference/config/next-config-js/skipProxyUrlNormalize#good-to-know",
+    "app/api-reference/config/next-config-js/skipProxyUrlNormalize",
+    "app/api-reference/config/next-config-js/skipTrailingSlashRedirect#good-to-know"
+   ],
+   "rank": null
+  },
+  {
+   "id": 27,
+   "question": "How do I serve my whole application under a sub-path like /docs?",
+   "top": [
+    "app/api-reference/config/next-config-js/basePath",
+    "pages/api-reference/config/next-config-js/basePath",
+    "app/getting-started/project-structure#top-level-folders",
+    "pages/getting-started/project-structure#top-level-folders",
+    "app/guides/migrating/from-create-react-app#using-a-custom-homepage-in-cra"
+   ],
+   "rank": 1
+  },
+  {
+   "id": 28,
+   "question": "Which setting produces a minimal server folder that is convenient for Docker images?",
+   "top": [
+    "app/guides/local-development#2-avoid-common-docker-pitfalls",
+    "pages/guides/incremental-static-regeneration#platform-support",
+    "app/guides/incremental-static-regeneration#platform-support",
+    "pages/getting-started/project-structure#top-level-folders",
+    "pages/api-reference/config/next-config-js/images#example-loader-configuration"
+   ],
+   "rank": null
+  },
+  {
+   "id": 29,
+   "question": "How do I export my site as plain HTML files with no Node.js server?",
+   "top": [
+    "app/glossary#static-export",
+    "app/getting-started/deploying#static-export",
+    "pages/getting-started/deploying#static-export",
+    "app/guides/backend-for-frontend#export-mode",
+    "pages/guides/static-exports#unsupported-features"
+   ],
+   "rank": 2
+  },
+  {
+   "id": 30,
+   "question": "How do I make an environment variable readable from browser code?",
+   "top": [
+    "app/guides/environment-variables#runtime-environment-variables",
+    "app/guides/self-hosting#environment-variables",
+    "pages/guides/environment-variables#bundling-environment-variables-for-the-browser",
+    "app/guides/environment-variables#bundling-environment-variables-for-the-browser",
+    "pages/api-reference/edge#environment-variables"
+   ],
+   "rank": 1
+  },
+  {
+   "id": 31,
+   "question": "Which .env file wins when the same variable is defined in several of them?",
+   "top": [
+    "pages/api-reference/config/next-config-js/output#environment-variable-files",
+    "app/api-reference/config/next-config-js/output#environment-variable-files",
+    "app/guides/environment-variables#environment-variable-load-order",
+    "pages/guides/environment-variables#environment-variable-load-order",
+    "app/guides/environment-variables#test-environment-variables"
+   ],
+   "rank": 3
+  },
+  {
+   "id": 32,
+   "question": "How can editors preview unpublished CMS content on a statically generated site?",
+   "top": [
+    "pages/building-your-application/data-fetching/get-static-props#preview-mode",
+    "pages/guides/preview-mode",
+    "pages/guides/preview-mode#fetch-preview-data",
+    "app/guides/draft-mode#when-your-cms-uses-a-separate-draft-endpoint",
+    "pages/guides/draft-mode"
+   ],
+   "rank": 2
+  },
+  {
+   "id": 33,
+   "question": "How do I add a nonce-based Content Security Policy?",
+   "top": [
+    "pages/guides/content-security-policy#adding-a-nonce-with-proxy",
+    "app/guides/content-security-policy#adding-a-nonce-with-proxy",
+    "pages/guides/content-security-policy#adding-a-nonce-with-proxy",
+    "app/guides/content-security-policy#adding-a-nonce-with-proxy",
+    "pages/guides/content-security-policy#reading-the-nonce"
+   ],
+   "rank": 1
+  },
+  {
+   "id": 34,
+   "question": "How do I defer loading a heavy client component until it is actually needed?",
+   "top": [
+    "app/guides/lazy-loading#importing-client-components",
+    "app/guides/lazy-loading",
+    "app/guides/lazy-loading#importing-client-components",
+    "pages/guides/lazy-loading#with-no-ssr",
+    "app/api-reference/file-conventions/route-segment-config/ensureStatic#client-components"
+   ],
+   "rank": 1
+  },
+  {
+   "id": 35,
+   "question": "How do I load a third-party analytics script only after the page becomes interactive?",
+   "top": [
+    "pages/api-reference/components/script#afterinteractive",
+    "pages/guides/scripts#strategy",
+    "pages/guides/scripts#application-scripts",
+    "app/api-reference/components/script#afterinteractive",
+    "app/guides/scripts#strategy"
+   ],
+   "rank": 1
+  },
+  {
+   "id": 36,
+   "question": "How can I turn off automatic prefetching for a link?",
+   "top": [
+    "app/guides/optimizing-prefetching#resolve-url-data-at-prefetch-time",
+    "app/guides/prefetching#preventing-too-many-prefetches",
+    "app/getting-started/linking-and-navigating#disabling-prefetching",
+    "app/guides/prefetching#preventing-prefetches-of-route-handlers",
+    "app/guides/prefetching#disabled-prefetch"
+   ],
+   "rank": 2
+  },
+  {
+   "id": 37,
+   "question": "How do I fetch data on every request in the Pages Router?",
+   "top": [
+    "pages/guides/migrating/app-router-migration#accessing-request-object",
+    "app/guides/migrating/app-router-migration#accessing-request-object",
+    "pages/guides/migrating/app-router-migration#step-6-migrating-data-fetching-methods",
+    "pages/building-your-application/routing/pages-and-layouts#data-fetching",
+    "pages/guides/migrating/app-router-migration#step-6-migrating-data-fetching-methods"
+   ],
+   "rank": null
+  },
+  {
+   "id": 38,
+   "question": "In the Pages Router, how do I create an endpoint that returns JSON?",
+   "top": [
+    "pages/building-your-application/routing/api-routes#sending-a-json-response",
+    "pages/building-your-application/routing/api-routes",
+    "pages/building-your-application/data-fetching/get-static-props#statically-generates-both-html-and-json",
+    "pages/building-your-application/routing/api-routes#streaming-responses",
+    "pages/guides/forms#server-forms"
+   ],
+   "rank": 1
+  },
+  {
+   "id": 39,
+   "question": "How can I customize the html and body tags in a Pages Router project?",
+   "top": [
+    "pages/building-your-application/routing/custom-document#customizing-renderpage",
+    "pages/building-your-application/routing/custom-document#customizing-renderpage",
+    "pages/building-your-application/routing/custom-document",
+    "pages/building-your-application/routing/custom-document#customizing-renderpage",
+    "app/api-reference/file-conventions/layout#root-layout"
+   ],
+   "rank": 1
+  },
+  {
+   "id": 40,
+   "question": "How do I set up unit testing with Vitest?",
+   "top": [
+    "app/guides/testing/vitest#manual-setup",
+    "pages/guides/testing/vitest#manual-setup",
+    "app/guides/testing/vitest",
+    "pages/guides/testing/vitest",
+    "app/guides/testing/vitest#manual-setup"
+   ],
+   "rank": 1
+  },
+  {
+   "id": 41,
+   "question": "How do I configure Nuxt server routes?",
+   "top": [
+    "app/guides/custom-server",
+    "app/getting-started/deploying#templates",
+    "pages/guides/custom-server",
+    "app/guides/custom-server",
+    "app/api-reference/config/next-config-js/serverExternalPackages"
+   ]
+  },
+  {
+   "id": 42,
+   "question": "What is the monthly price of the Vercel Pro plan?",
+   "top": [
+    "app/guides/incremental-static-regeneration",
+    "app/guides/incremental-static-regeneration",
+    "app/guides/streaming",
+    "app/guides/incremental-static-regeneration-cache-components#prepare-your-routes",
+    "app/guides/incremental-static-regeneration-cache-components#example"
+   ]
+  },
+  {
+   "id": 43,
+   "question": "How do I create a Django model with a foreign key?",
+   "top": [
+    "community/contribution-guide#nested-fields",
+    "app/guides/ai-models#set-up-ai-gateway",
+    "app/guides/interactive-apps#step-6-manage-form-lifecycle",
+    "app/api-reference/functions/generate-metadata#open-graph-fields",
+    "app/guides/forms#how-it-works"
+   ]
+  },
+  {
+   "id": 44,
+   "question": "Which Next.js release will remove the Pages Router, and on what date?",
+   "top": [
+    "https://nextjs.org/docs#app-router-and-pages-router",
+    "pages/guides/migrating/app-router-migration#upgrading-new-features",
+    "app/guides/upgrading/version-16#other-experimental-flags-removed-in-nextjs-16",
+    "app/guides/upgrading/version-16#other-experimental-flags-removed-in-nextjs-16",
+    "app/guides/upgrading/version-16#other-experimental-flags-removed-in-nextjs-16"
+   ]
+  },
+  {
+   "id": 45,
+   "question": "How do I set up a Kubernetes horizontal pod autoscaler?",
+   "top": [
+    "pages/api-reference/config/next-config-js/images#example-loader-configuration",
+    "app/api-reference/config/next-config-js/images#example-loader-configuration",
+    "pages/api-reference/components/image-legacy#built-in-loaders",
+    "app/guides/ci-build-caching#github-actions",
+    "pages/guides/incremental-static-regeneration#platform-support"
+   ]
+  },
+  {
+   "id": 46,
+   "question": "Which built-in Next.js component sets up a WebRTC video call?",
+   "top": [
+    "app/guides/videos#open-source-next-video-component",
+    "app/guides/progressive-web-apps#1-creating-the-web-app-manifest",
+    "pages/api-reference/cli/next#commands",
+    "app/api-reference/cli/next#commands",
+    "pages/getting-started/installation#create-with-the-cli"
+   ]
+  },
+  {
+   "id": 47,
+   "question": "What is the built-in Next.js API for processing Stripe payments?",
+   "top": [
+    "app/guides/analytics#client-instrumentation",
+    "pages/guides/open-telemetry#custom-spans",
+    "pages/guides/analytics#client-instrumentation",
+    "app/guides/backend-for-frontend#nextrequest-and-nextresponse",
+    "app/guides/analytics"
+   ]
+  },
+  {
+   "id": 48,
+   "question": "Who is the current CEO of Vercel?",
+   "top": [
+    "app/getting-started/fetching-data#with-the-fetch-api",
+    "app/guides/incremental-static-regeneration#on-demand-revalidation-with-revalidatetag",
+    "app/api-reference/functions/fetch",
+    "app/guides/incremental-static-regeneration",
+    "community#social-media"
+   ]
+  },
+  {
+   "id": 49,
+   "question": "How do I write a SwiftUI navigation stack?",
+   "top": [
+    "app/api-reference/functions/navigation#type",
+    "pages/api-reference/functions/use-search-params#sharing-components-with-app-router",
+    "app/api-reference/functions/navigation#keeping-a-routes-prefetch-static",
+    "app/guides/instant-navigation",
+    "app/api-reference/functions/navigation#usage"
+   ]
+  },
+  {
+   "id": 50,
+   "question": "What built-in Next.js hook manages global state like Redux does?",
+   "top": [
+    "architecture/nextjs-compiler#build-lifecycle-hooks",
+    "app/api-reference/functions/after#platform-support",
+    "app/guides/preserving-ui-state#the-has-selector",
+    "pages/guides/upgrading/version-16#react-hooks-lint-rules",
+    "app/api-reference/config/next-config-js/reactCompiler#how-it-works"
+   ]
+  }
+ ]
+}
